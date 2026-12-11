@@ -1,7 +1,7 @@
 // Dados centrais do site — edite aqui
 export const SITE = {
   nome: 'Portilho Inteligência Comercial',
-  whatsapp: '5548988677262',
+  whatsapp: '5548985067715',
   whatsappTexto: 'Olá, vim do site da Portilho.',
   email: 'jhonatan.portilho@gmail.com',
   cidade: 'Florianópolis',
